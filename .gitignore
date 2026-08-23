@@ -1,0 +1,20 @@
+# Segredos - NUNCA versionar
+.env
+.oci/
+
+# Documentos originais (proprietários das companhias aéreas - não redistribuir)
+Dados/*.pdf
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+*.egg-info/
+
+# IDE
+.vscode/
+
+# Sistema
+.DS_Store
+Thumbs.db
